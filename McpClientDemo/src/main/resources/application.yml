@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: McpClientDemo
+
+  ai:
+    openai:
+      api-key: {GEMINI_API_KEY}
+      base-url: https://generativelanguage.googleapis.com/v1beta/openai/
+      chat:
+        completions-path: /chat/completions
+        options:
+          model: gemini-2.5-flash
+    mcp:
+      client:
+        enabled: true
+        name: math-mcp-client
+        version: 0.0.1
+        type: ASYNC
+        sse:
+          connections:
+            math-mcp-server:
+              url: http://localhost:8081
+
+server:
+  port: 8080

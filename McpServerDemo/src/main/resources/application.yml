@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: McpServerDemo
+
+  main:
+    banner-mode: off
+
+  ai:
+    mcp:
+      server:
+        name: math-mcp-server
+        version: 0.0.1
+
+server:
+  port: 8081
